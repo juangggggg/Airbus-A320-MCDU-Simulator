@@ -1,0 +1,34 @@
+{
+  "_comment": "Documented using Lucid for VS Code: https://marketplace.visualstudio.com/items?itemName=LucidSoftware.lucidforvscode",
+  "schemaVersion": 2,
+  "diagrams": [
+    {
+      "documentId": "16a118af-d5c8-4733-858c-b098aa57ef11",
+      "title": "MCDU FLOW",
+      "pages": [
+        {
+          "id": "0_0",
+          "title": "Page 1"
+        }
+      ],
+      "artifacts": [
+        {
+          "fileName": "mcdu_flow_16a118af-d5c8-4733-858c-b098aa57ef11_0_0.png",
+          "format": "png",
+          "scope": {
+            "type": "page",
+            "pageId": "0_0"
+          },
+          "actionHistoryLength": 1338,
+          "exportOptions": {
+            "crop": {
+              "type": "content"
+            },
+            "dpi": 160,
+            "includePageFill": false
+          }
+        }
+      ]
+    }
+  ]
+}
