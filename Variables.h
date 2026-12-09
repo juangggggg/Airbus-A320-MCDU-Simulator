@@ -1,14 +1,56 @@
 #ifndef VARIABLES_H
 #define VARIABLES_H
 
-typedef struct FM_GC {
-    char Co_RTE[5];
-    char FROM_TO[20];
-    char ALTN_RTE[5];
-    char FLT_NBR[8];
-    double COST_INDEX;
-    char CRZ_FL[6];
-    int TEMP;
-} FM_GC;
+typedef struct {
+    int forwardPax;
+    int aftPax;
+
+    double averagePaxWeight;
+
+    double forwardCargo;
+    double aftCargo;
+    double bulkCargo;
+
+    double leftTankFuel;
+    double rightTankFuel;
+    double centerTankFuel;
+
+} WeightBalanceInput;
+
+
+typedef struct {
+    double oew;
+    double oewMoment;
+
+    double forwardPaxArm;
+    double aftPaxArm;
+
+    double forwardCargoArm;
+    double aftCargoArm;
+    double bulkCargoArm;
+
+    double leftTankArm;
+    double rightTankArm;
+    double centerTankArm;
+
+    double lemac;
+    double macLength;
+
+} AircraftData;
+
+typedef struct {
+    double blockFuel;
+    double taxiFuel;
+    double tripFuel;
+
+    double contingencyFuel;
+    double alternateFuel;
+    double finalReserveFuel;
+    double extraFuel;
+
+    double currentFOB;
+    double fuelBurned;
+
+} FuelInput;
 
 #endif
