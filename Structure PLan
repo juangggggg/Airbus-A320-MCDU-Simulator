@@ -1,0 +1,29 @@
+A320-MCDU/
+│
+├── A320_Main.c
+│
+├── mcdu/
+│   ├── mcdu.c
+│   ├── mcdu.h
+│   ├── mcdu_menu.c
+│   └── scratchpad.c
+│
+├── pages/
+│   ├── init.c
+│   ├── flight_plan.c
+│   ├── performance.c
+│   ├── progress.c
+│   ├── direct_to.c
+│   ├── fuel_prediction.c
+│   ├── radio_navigation.c
+│   ├── data.c
+│   └── secondary_flight_plan.c
+│
+├── calculations/
+│   ├── weight_balance.c
+│   ├── fuel_calculation.c
+│   ├── takeoff_performance.c
+│   └── landing_performance.c
+│
+└── include/
+    └── headers...
