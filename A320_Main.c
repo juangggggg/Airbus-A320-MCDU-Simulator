@@ -57,24 +57,28 @@ MCDU/1st page - functions and its own pages.
 */
 //MCDU main PAGES
 void FMGC(){
-    FM_GC a;
 
+    //layout fixed!
+  FM_GC a;
+    printf("\n\n");
     printf("\t\t\tINIT\n\n");
-    printf("CO RTE\t\t\tFROM/TO\n\n");
+    printf("CO RTE\t\t\t\t\t\tFROM/TO\n\n");
     printf("ALTN / CO RTE\n\n");
-    printf("FLT NBR\t\t\tIRIS INIT\n\n\n");
+    printf("FLT NBR\t\t\t\t\t\tIRIS INIT\n\n\n");
     printf("COST INDEX\n\n");
     printf("CRZ FL / TEMP\n\n->");
-    scanf(" %c %c %c %s %lf %s %d", a.Co_RTE, a.FROM_TO, 
-                                    a.ALTN_RTE, a.FLT_NBR,
-                                    a.COST_INDEX, a.CRZ_FL,
-                                    a.TEMP);
 
+    scanf("%4s %9s %4s %7s %lf %5s %d",
+          a.Co_RTE, a.FROM_TO,
+          a.ALTN_RTE, a.FLT_NBR,
+          &a.COST_INDEX, a.CRZ_FL,
+          &a.TEMP);
+    printf("\n\n");
     printf("\t\t\tINIT\n\n");
-    printf("CO RTE\t\t\tFROM/TO\n%c\t\t\t\t%c\n", a.Co_RTE, a.FROM_TO);
-    printf("ALTN / CO RTE\n%c\n", a.ALTN_RTE);
-    printf("FLT NBR\t\t\tIRIS INIT\n%s\n\n", a.FLT_NBR);
-    printf("COST INDEX\n%lf", a.COST_INDEX);
+    printf("CO RTE\t\t\t\t\tFROM/TO\n%s\t\t %19s\n", a.Co_RTE, a.FROM_TO);
+    printf("ALTN / CO RTE\n%s\n", a.ALTN_RTE);
+    printf("FLT NBR\t\t\t\t\tIRIS INIT\n%s\n\n", a.FLT_NBR);
+    printf("COST INDEX\n%.2lf\n", a.COST_INDEX);
     printf("CRZ FL / TEMP\n%s  /  %d\n", a.CRZ_FL, a.TEMP);
 }
 void ATSU(){
